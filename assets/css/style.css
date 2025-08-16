@@ -1,0 +1,42 @@
+.cdt-wrapper{
+    background: #fff;
+    padding: 20px 125px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: url("../images/p2.png");
+}
+p.camp-title{
+    font-size: 27px;
+    font-weight: bold;
+    margin: 10px 0 32px 0;
+}
+div.coupon-title span{
+    background: #00B489;
+    padding: 4px 10px;
+    border-radius: 3px;
+    color: #fff;
+}
+#cdt-countdown{
+    display: flex;
+    flex-direction: row-reverse;
+    font-family: IRANSansfanum;
+}
+.cdt-days,.cdt-hours,.cdt-minutes,.cdt-seconds{
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    width: 56px;
+    height: 56px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3px;
+    margin: 3px;
+}
+.expired-countdown{
+    background: #EF5350;
+    padding: 14px;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 3px;
+}
